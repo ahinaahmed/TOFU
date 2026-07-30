@@ -1,0 +1,8 @@
+{
+  "name": "Remix Go Digital Website",
+  "description": "A comprehensive digital marketing agency website built with React, featuring sections for digital marketing, graphic design, video and animation, website design, and a contact page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
